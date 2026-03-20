@@ -1,0 +1,9 @@
+{
+  "name": "qadashboard",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:server": "cd server && bun run dev",
+    "dev:client": "cd client && bun run dev",
+    "install:all": "cd server && bun install && cd ../client && bun install"
+  }
+}
